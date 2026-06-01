@@ -5,7 +5,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 # Gets the root project folder regardless of where the file is run from
-VECTORSTORE_PATH = BASE_DIR / "notebook" / "data" / "vectorstore.faiss"
+VECTORSTORE_PATH = BASE_DIR / "notebook" / "data" / "vectorstore"
 embeddings=HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 vectorstore = FAISS.load_local(
     VECTORSTORE_PATH,
