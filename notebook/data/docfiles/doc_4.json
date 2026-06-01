@@ -1,0 +1,7 @@
+{
+  "page_content": "Question:show me invoicethe invoice \n\n Answer:I understand your need to locate your bill with invoice number the invoice. Let me assist you with that. Please give me a moment to check our records and find the necessary information for you.",
+  "metadata": {
+    "category": "INVOICE",
+    "intent": "check_invoice"
+  }
+}

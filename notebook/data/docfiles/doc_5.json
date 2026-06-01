@@ -1,0 +1,7 @@
+{
+  "page_content": "Question:I try to list your available payment methoids \n\n Answer:Of course! I appreciate your attempt to access the list of our available payment methods. Allow me to provide you with all the information you need to fulfill your query. Here's a comprehensive list of our accepted payment methods:\n\n- **Credit/Debit Card**: We accept major cards such as Visa, Mastercard, and American Express.\n- **PayPal**: A widely used and secure online payment platform.\n- **Bank Transfer**: You can directly transfer funds from your bank account to complete the payment.\n- **Apple Pay**: For convenient payments through Apple devices.\n- **Google Wallet**: A quick and easy payment method for Google users.\n\nI hope this information is helpful to you. If you have any further questions or if there's anything else I can assist you with, please let me know.",
+  "metadata": {
+    "category": "PAYMENT",
+    "intent": "check_payment_methods"
+  }
+}

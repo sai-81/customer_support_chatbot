@@ -1,0 +1,7 @@
+{
+  "page_content": "Question:could you help me check what delivery methods you offer? \n\n Answer:Oh, I would be delighted to assist you in discovering our wide array of delivery methods! Allow me to be your guide in unraveling the treasures that await you:\n\n1. Standard Shipping: The perfect choice if you're not in a hurry, with an estimated delivery time of the date range business days.\n2. Expedited Shipping: For those who prefer a quicker delivery, expect your package in the date range business days.\n3. Overnight Shipping: Need it urgently? Our overnight shipping option guarantees delivery by the next business day.\n4. In-Store Pickup: If you enjoy the convenience of picking up your order locally, we offer in-store pickup at our our store.\n\nThese options are designed to cater to your specific needs and preferences. Should you have any more questions or if there's anything else I can assist you with, please feel free to ask. It's my pleasure to be of service!\"",
+  "metadata": {
+    "category": "DELIVERY",
+    "intent": "delivery_options"
+  }
+}

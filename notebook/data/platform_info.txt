@@ -1,0 +1,96 @@
+COMPANY NAME
+Our company is xyz, a fast and reliable online food delivery platform.
+
+WEBSITE
+Our website is www.xyz.com
+Our mobile app is available on Google Play Store and Apple App Store.
+
+CONTACT SUPPORT
+Email: support@xyz.com
+Phone: 1800-XXX-XXXX (Available 24/7)
+Live Chat: Available on our website and mobile app
+
+ABOUT US
+xyz delivers food from top restaurants to your doorstep.
+We operate in 50+ cities across India.
+We partner with 10,000+ restaurants nationwide.
+
+ORDERING
+You can place an order via our website or mobile app.
+Select your location, browse restaurants, add items to cart and checkout.
+Minimum order value is ₹99.
+You can schedule orders up to 2 hours in advance.
+You can add special instructions for your order in the notes section.
+
+DELIVERY
+Standard delivery time is 30-45 minutes.
+Delivery time may vary based on distance, weather and restaurant preparation time.
+Delivery is available from 8am to 11pm daily.
+We charge a delivery fee of ₹30 for orders below ₹199.
+Free delivery on orders above ₹199.
+You can track your order live on the app or website.
+
+DELIVERY AREAS
+We currently deliver in 50+ cities across India.
+To check if we deliver to your area, enter your address on our website or app.
+We are constantly expanding to new cities.
+
+PAYMENT METHODS
+We accept UPI, Credit Cards, Debit Cards, Net Banking and Cash on Delivery.
+We also accept xyz Wallet, Paytm, PhonePe and Google Pay.
+EMI options available on orders above ₹999 on select credit cards.
+Cash on Delivery is available for orders below ₹2000.
+
+OFFERS & DISCOUNTS
+We offer daily deals and discounts on select restaurants.
+Use code WELCOME50 for 50% off on your first order.
+xyz Pro members get free delivery on all orders.
+Check the offers section on the app for latest deals.
+
+CANCELLATION POLICY
+You can cancel your order within 2 minutes of placing it for a full refund.
+Once the restaurant starts preparing your order, cancellation is not possible.
+In case of late delivery beyond 60 minutes, you can cancel for a full refund.
+To cancel, go to My Orders and click Cancel Order.
+
+REFUND POLICY
+Refunds are processed within 5-7 business days to the original payment method.
+FoodDash Wallet refunds are instant.
+If you paid via UPI or Net Banking, refund takes 3-5 business days.
+If you paid via Credit or Debit card, refund takes 5-7 business days.
+
+WRONG OR MISSING ITEMS
+If you received a wrong or missing item, report it within 24 hours of delivery.
+Go to My Orders, select the order and click Report an Issue.
+We will process a refund or redelivery within 24 hours.
+
+FOOD QUALITY ISSUES
+If you are unhappy with the food quality, report it within 1 hour of delivery.
+Go to My Orders, select the order and click Report an Issue.
+Our team will review and process a refund if applicable.
+
+ACCOUNT & PROFILE
+You can create an account using your email, phone number or Google account.
+To edit your profile, go to Settings and click Edit Profile.
+You can save multiple delivery addresses in your account.
+To delete your account, contact support@xyz.com
+
+PASSWORD RESET
+To reset your password, click Forgot Password on the login page.
+Enter your registered email or phone number.
+You will receive a reset link on your email or OTP on your phone.
+
+FOODDASH PRO
+FoodDash Pro is our premium membership at ₹149 per month.
+Pro members get free delivery, exclusive discounts and priority support.
+To subscribe, go to FoodDash Pro section in the app.
+You can cancel Pro membership anytime from Settings.
+
+RESTAURANT PARTNERS
+If you are a restaurant owner and want to partner with FoodDash,
+visit www.xyz.com/partner or email partners@xyz.com
+
+FEEDBACK & RATINGS
+After every order you can rate the restaurant and delivery partner.
+Your feedback helps us improve our service.
+To give feedback, go to My Orders and click Rate Order.

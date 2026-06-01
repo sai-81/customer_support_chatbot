@@ -1,0 +1,7 @@
+{
+  "page_content": "Question:give me information about a delivery address modification \n\n Answer:I'm happy to help! If you need information on modifying your delivery address, we are here to assist you. Simply provide us with the new address details, and our team will ensure that your package is delivered to the updated location.",
+  "metadata": {
+    "category": "SHIPPING",
+    "intent": "change_shipping_address"
+  }
+}

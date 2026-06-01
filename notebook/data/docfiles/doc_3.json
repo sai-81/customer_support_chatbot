@@ -1,0 +1,7 @@
+{
+  "page_content": "Question:I can't ifnd the bloody termination charge, I need help \n\n Answer:No worries! I'll assist you in finding the termination charge. Please provide me with your account details, and I'll look it up for you.",
+  "metadata": {
+    "category": "CANCEL",
+    "intent": "check_cancellation_fee"
+  }
+}
